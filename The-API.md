@@ -1,5 +1,6 @@
 #The API
 The MidiPlayer plugin has a simple API that allows you to create your own plugins that are going to play custom music.
+
 [Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
 
 ## The main plugin class.
@@ -14,7 +15,7 @@ Use `getInstance()` to obtain an instance of the plugin main class.
 Use `getMusicPlayer()` to obtain an instance of the music player class.
 
 ## Playing music
-To play music you need to use the **MusicPlayer** class. It is responsible for sending music to the players.
+To play music you need to use the **MusicPlayer** class. It is responsible for playing all the tracks.
 
     public class MusicPlayer {
         public void playTrack(BaseTrack track);
@@ -44,5 +45,30 @@ The result of the `loadFile(File midiFile)` is a instance of **NoteTrack**. This
 Use `isError()` to check if the result is an error or valid note entry.
 Use `getMessage()` to get the error message.
 Use `getNotes()` to get the loaded notes.
+
+## The track class
+In order to play music you need to create a track class. You can use the basic, abstract **BaseTrack** or any of the more specific child classes.
+
+    public abstract class BaseTrack {
+        public BaseTrack(NoteFrame[] notes, boolean loop);
+        public final void rewind();
+        protected abstract Player[] getPlayers();
+        protected abstract Location getLocation();
+        public void play(long delta);
+        public boolean isFinished();
+    }
+
+The `BaseTrack(NoteFrame[] notes, boolean loop)` sets the notes and the loop flag of the **BaseTrack**.
+The `rewind()` rewinds the track to its beginning. You should use this if you want to play the track again after it has finished or want to play it from the start for some reason.
+The `getPlayers()` provides the list of players that should hear the track.
+The `getLocation()` provides the location from with the sound is emitted. If this is set to null MidiPlayer will set play the sound from the position of each player that hears the sound individually.
+The `play(long delta)` is used by **MusicPlayer** to play next notes.
+The `isFinished()` determines if the track has ended.
+
+Sub classes:
+* **GlobalTrack** - A global track that is heard for all players on the server,
+* **BasePlayerTrack** - Abstract track that is heard only for provided list of players,
+* **PlayerTrack** - A global track that is heard only for the provided list of players,
+* **LocationTrack** - A track that is heard only for the provided list of players from a specified location.
 
 [Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
