@@ -14,6 +14,6 @@
 Enable or disable the plugin version checking
 
 ##map
-Instrument map file. The file needs to by in __/plugins/MidiPlayer/__ directory.
+Instrument map file. The file needs to be in __/plugins/MidiPlayer/__ directory.
 
 [Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
