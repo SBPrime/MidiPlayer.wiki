@@ -1,5 +1,6 @@
 #Instrument map
 This file contains the mapping for MIDI instruments. This file is used to map each MIDI instrument number (program) to minecraft sound. You are able to add comments, default instruments (if the program is not mapped) or map different sounds for different instrument octaves.
+
 [Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
 
 ## Sample
