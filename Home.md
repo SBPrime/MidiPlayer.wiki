@@ -47,4 +47,4 @@ This plugin uses MCStats to gather statistics. It gathers only the standard stat
 
 Thank you for using this plugin.
 
-[![Thank you](http://api.mcstats.org/plugin-preview/MidiPlayer.png)](http://mcstats.org/plugin/MidiPlayer)
+[![Thank you](http://i.mcstats.org/MidiPlayer/Global+Statistics.borderless.png)](http://mcstats.org/plugin/MidiPlayer)
