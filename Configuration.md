@@ -1,0 +1,19 @@
+#Configuration
+[Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
+
+##Sample:
+    midiPlayer:
+      #Do not change
+      version: 1
+      #check for updates
+      checkVersion: true
+      #File containing instrument mapping
+      map: default.map
+
+##checkVersion
+Enable or disable the plugin version checking
+
+##map
+Instrument map file. The file needs to by in __/plugins/MidiPlayer/__ directory.
+
+[Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
