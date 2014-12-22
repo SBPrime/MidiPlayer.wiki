@@ -36,7 +36,7 @@ See [configuration page](https://github.com/SBPrime/MidiPlayer/wiki/Configuratio
 See [instrument map page](https://github.com/SBPrime/MidiPlayer/wiki/Instrument-map)
 
 ## API
-See API page
+See [API page](https://github.com/SBPrime/MidiPlayer/wiki/The-API)
 
 ## Plugins using this plugin.
 If you made a plugin that uses MidiPlayer contact me and I'll put it on this list!
