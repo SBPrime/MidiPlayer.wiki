@@ -27,10 +27,13 @@ If you like you can buy me a pizza ;)
 * API allowing other plugins to play custom music
 
 ## Commands & permissions
-See commands page
+See [commands page](https://github.com/SBPrime/MidiPlayer/wiki/Commands)
+
+## Configuration file
+See [configuration page](https://github.com/SBPrime/MidiPlayer/wiki/Configuration)
 
 ## Instrument map
-See map file page
+See [instrument map page](https://github.com/SBPrime/MidiPlayer/wiki/Instrument-map)
 
 ## API
 See API page
