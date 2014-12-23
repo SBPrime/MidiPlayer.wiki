@@ -26,6 +26,9 @@ If you like you can buy me a pizza ;)
 * configurable MIDI instrument to Minecraft sounds map.
 * API allowing other plugins to play custom music
 
+## Better sound
+If you want your players to experience better sound quality use the [GeneralMidi instruments resource pack for minecraft](https://github.com/SBPrime/GMResourcePack/releases/tag/v1.0) and [gm.map](https://github.com/SBPrime/MidiPlayer/releases/download/v0.0.2/gm.map) file.
+
 ## Commands & permissions
 See [commands page](https://github.com/SBPrime/MidiPlayer/wiki/Commands)
 
