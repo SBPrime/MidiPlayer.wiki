@@ -52,4 +52,38 @@ Since MIDI supports 128 different instruments and minecraft has only 5 instrumen
 
     D	note.harp			100%	0-1	2-3	4-5	6-7	8-9	10	#Default mapping
 
+#Drum map
+The drum map contains the mapping for the drum station instruments. It is used to map each instrument to minecraft sound. You are able to add comments, default instruments (if the instrument is not mapped).
+
+##Sample
+
+    #Note | Sound patch | Base volume
+    #D	note.bd		100%    #Default mapping
+    35	note.snare	100%    #Acoustic Bass Drum
+    36	note.snare	100%    #Bass Drum 1
+    37	note.snare	100%    #Side Stick
+
+##Instrument definition
+Each drum definition line is divided into 3 sections:
+* Drum ID
+* Minecraft sound patch
+* Volume modification
+
+**Sample:**
+
+    35	note.snare	100%    #Acoustic Bass Drum
+
+###Instrument ID
+
+This is the drum instrument number. The number needs to by in range from 0 to 127.
+
+
+###Minecraft sound patch
+
+This is the path to minecraft sound that will by used as the drum instrument. You can use any sound that is available in minecraft or in any resource pack.
+
+###Volume modification
+
+This section allows you to modify the basic volume of the sound. The value needs to by in range from 1% to 100%.
+
 [Back to main](https://github.com/SBPrime/MidiPlayer/wiki)
