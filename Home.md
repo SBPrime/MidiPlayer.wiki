@@ -27,7 +27,9 @@ If you like you can buy me a pizza ;)
 * API allowing other plugins to play custom music
 
 ## Better sound
-If you want your players to experience better sound quality use the [GeneralMidi instruments resource pack for minecraft](https://github.com/SBPrime/GMResourcePack/releases/tag/v1.0) and [gm.map](https://github.com/SBPrime/MidiPlayer/releases/download/v0.0.2/gm.map) file.
+If you want your players to experience better sound quality you should consider using one of the of the instrument resource files:
+    General Midi ([resource](https://github.com/SBPrime/GMResourcePack/releases/), [mappings](https://github.com/SBPrime/MidiPlayer/releases/download/v0.0.2/gm.map)), contains all the Midi instruments.
+    Multiplayer Piano by Lamp ([resource](https://github.com/ledlamp/MPPinMinecraft))
 
 ## Commands & permissions
 See [commands page](https://github.com/SBPrime/MidiPlayer/wiki/Commands)
